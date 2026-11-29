@@ -1,0 +1,18 @@
+{
+  "name": "cashflow-desk-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "render": "remotion render src/index.ts CashflowEp01 out/CashflowDesk_Ep01_Remotion_1080p.mp4 --codec=h264 --concurrency=2"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.242",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.242"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.1",
+    "typescript": "5.6.3"
+  }
+}
